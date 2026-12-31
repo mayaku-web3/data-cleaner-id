@@ -1,0 +1,17 @@
+version: 1
+name: data-cleaner-id
+description: |
+  Clean messy Indonesian CSV/TSV data for AI agents: dedupe rows,
+  normalize headers, +62 phone numbers, IDR amounts, ISO dates,
+  and per-column profiling. Data you already own only, no scraping.
+  Built with AI assistance; examples are synthetic.
+runtime: python
+entry: src/mcp_server.py
+startCommand:
+  type: stdio
+  command: python3 src/mcp_server.py
+bridge:
+  mode: stdio
+# Pricing is configured on the MCPize listing/dashboard, not here:
+# Free 100 req/day, Pro $9/month; x402 pay-per-call clean_csv $0.01,
+# profile_csv $0.005, normalize_phone_id/parse_idr $0.001.
