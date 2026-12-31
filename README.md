@@ -1,7 +1,18 @@
 # Data Cleaner ID — Indonesian CSV Cleaner MCP Server
+[![MCPize](https://mcpize.com/badge/@wbl8767/data-cleaner-id)](https://mcpize.com/mcp/data-cleaner-id)
 
 MCP tools for AI agents working with messy Indonesian business data.
 Input is CSV/TSV text you already own — no scraping, no external calls.
+
+## Connect via MCPize
+
+Connect this MCP server to Claude Code using the MCPize CLI.
+
+```bash
+npx mcpize install data-cleaner-id --client claude-code
+```
+
+Or connect at: **https://mcpize.com/mcp/data-cleaner-id**
 
 ## Tools
 
